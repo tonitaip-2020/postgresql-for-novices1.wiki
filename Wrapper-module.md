@@ -1,3 +1,0 @@
-# Wrapper interfaces
-
-# Wrapper architecture
