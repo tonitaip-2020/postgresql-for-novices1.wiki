@@ -2,7 +2,7 @@
 
 ## For users
 
-* [FAQ](https://github.com/Project-C-SQL/postgresql-for-novices/wiki/Home/_edit#faq)
+* [FAQ](https://github.com/Project-C-SQL/postgresql-for-novices/wiki#faq)
 
 ## For developers and maintainers
 
