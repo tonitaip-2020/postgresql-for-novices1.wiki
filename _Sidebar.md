@@ -4,3 +4,4 @@
   * [Semantic analysis](https://github.com/Project-C-SQL/postgresql-for-novices/wiki/Semantic-analysis)
   * [Syntactic analysis](https://github.com/Project-C-SQL/postgresql-for-novices/wiki/Syntactic-analysis)
   * [Psql wrapper](https://github.com/Project-C-SQL/postgresql-for-novices/wiki/Psql-wrapper) 
+* [Code style & paradigm](https://github.com/Project-C-SQL/postgresql-for-novices/wiki/Code-style-&-paradigm)
