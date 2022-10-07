@@ -7,7 +7,6 @@
 ## For developers and maintainers
 
 * [Program architecture](https://github.com/Project-C-SQL/postgresql-for-novices/wiki/Program-architecture)
-* [Program architecture](https://github.com/Project-C-SQL/postgresql-for-novices/wiki/Program-architecture)
   * [Semantic analysis](https://github.com/Project-C-SQL/postgresql-for-novices/wiki/Semantic-analysis)
   * [Syntactic analysis](https://github.com/Project-C-SQL/postgresql-for-novices/wiki/Syntactic-analysis)
   * [Psql wrapper](https://github.com/Project-C-SQL/postgresql-for-novices/wiki/Psql-wrapper) 
