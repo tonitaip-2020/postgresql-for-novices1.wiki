@@ -21,3 +21,4 @@
 # FAQ:
 
 # Configuration:
+The configuration finds files based on [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html)
