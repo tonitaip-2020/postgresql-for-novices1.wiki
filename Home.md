@@ -19,3 +19,5 @@
 * Project poster
 
 # FAQ:
+
+# Configuration:
