@@ -3,6 +3,7 @@
 ## For users
 
 * [FAQ](https://github.com/Project-C-SQL/postgresql-for-novices/wiki#faq)
+* [Configuration](https://github.com/Project-C-SQL/postgresql-for-novices/wiki#configuration)
 
 ## For developers and maintainers
 
