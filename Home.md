@@ -25,3 +25,7 @@ The configuration files are read in order from: /etc/pg4n/config then from $XDG_
 
 Options in the configuration file are written like: "option_name value" where value may be: true, 1, yes, false, 0, or no
 
+By default all warnings are enabled. Warnings can be disabled by warning type (which can be found from every warning message's end) e.g.
+```
+CmpDomains false
+```
